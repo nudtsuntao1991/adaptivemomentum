@@ -1,0 +1,11 @@
+Requirements:
+
+    torch
+    torchvision
+    tensorboardX
+    lion_pytorch
+    
+Runing Script:
+
+    python train_val.py --lr [learning_rate] --theta [theta] --zeta [zeta] --Algorithm [ASIGNSGD/LION] --log_dir [Logging_directory]
+    
